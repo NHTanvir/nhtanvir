@@ -14,12 +14,12 @@
 <h3 align="center">⭐ Featured Repositories</h3>
 
 <p align="center">
-  <a href="https://github.com/NHTanvir/wp-pond"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=NHTanvir&repo=wp-pond&theme=radical&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=10B981" alt="wp-pond" /></a>
-  <a href="https://github.com/NHTanvir/lancer"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=NHTanvir&repo=lancer&theme=radical&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=10B981" alt="lancer" /></a>
-  <a href="https://github.com/NHTanvir/easy-redirect"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=NHTanvir&repo=easy-redirect&theme=radical&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=10B981" alt="easy-redirect" /></a>
-  <a href="https://github.com/NHTanvir/NextCommerce"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=NHTanvir&repo=NextCommerce&theme=radical&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=10B981" alt="NextCommerce" /></a>
-  <a href="https://github.com/NHTanvir/rapid-crm"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=NHTanvir&repo=rapid-crm&theme=radical&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=10B981" alt="rapid-crm" /></a>
-  <a href="https://github.com/NHTanvir/mcp-security-scan"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=NHTanvir&repo=mcp-security-scan&theme=radical&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=10B981" alt="mcp-security-scan" /></a>
+  <a href="https://github.com/NHTanvir/wp-pond"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=NHTanvir&repo=wp-pond&cache_seconds=21600&theme=radical&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=10B981" alt="wp-pond" /></a>
+  <a href="https://github.com/NHTanvir/lancer"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=NHTanvir&repo=lancer&cache_seconds=21600&theme=radical&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=10B981" alt="lancer" /></a>
+  <a href="https://github.com/NHTanvir/easy-redirect"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=NHTanvir&repo=easy-redirect&cache_seconds=21600&theme=radical&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=10B981" alt="easy-redirect" /></a>
+  <a href="https://github.com/NHTanvir/NextCommerce"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=NHTanvir&repo=NextCommerce&cache_seconds=21600&theme=radical&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=10B981" alt="NextCommerce" /></a>
+  <a href="https://github.com/NHTanvir/rapid-crm"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=NHTanvir&repo=rapid-crm&cache_seconds=21600&theme=radical&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=10B981" alt="rapid-crm" /></a>
+  <a href="https://github.com/NHTanvir/mcp-security-scan"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=NHTanvir&repo=mcp-security-scan&cache_seconds=21600&theme=radical&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=10B981" alt="mcp-security-scan" /></a>
 </p>
 
 <p align="center"><i>If something here is useful to you, a ⭐ on the repo really helps — thank you!</i></p>
