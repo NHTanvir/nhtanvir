@@ -13,38 +13,14 @@
 
 <h3 align="center">⭐ Featured Repositories</h3>
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/NHTanvir/wp-pond"><img width="100%" src="https://raw.githubusercontent.com/NHTanvir/nhtanvir/master/assets/cards/wp-pond.svg" alt="wp-pond" /></a><br/>
-      <a href="https://github.com/NHTanvir/wp-pond/stargazers"><img src="https://img.shields.io/github/stars/NHTanvir/wp-pond?style=for-the-badge&logo=github&label=Stars&color=7C3AED" alt="wp-pond stars" /></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/NHTanvir/awesome-ai-dev-tools"><img width="100%" src="https://raw.githubusercontent.com/NHTanvir/nhtanvir/master/assets/cards/awesome-ai-dev-tools.svg" alt="awesome-ai-dev-tools" /></a><br/>
-      <a href="https://github.com/NHTanvir/awesome-ai-dev-tools/stargazers"><img src="https://img.shields.io/github/stars/NHTanvir/awesome-ai-dev-tools?style=for-the-badge&logo=github&label=Stars&color=7C3AED" alt="awesome-ai-dev-tools stars" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/NHTanvir/lancer"><img width="100%" src="https://raw.githubusercontent.com/NHTanvir/nhtanvir/master/assets/cards/lancer.svg" alt="lancer" /></a><br/>
-      <a href="https://github.com/NHTanvir/lancer/stargazers"><img src="https://img.shields.io/github/stars/NHTanvir/lancer?style=for-the-badge&logo=github&label=Stars&color=7C3AED" alt="lancer stars" /></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/NHTanvir/easy-redirect"><img width="100%" src="https://raw.githubusercontent.com/NHTanvir/nhtanvir/master/assets/cards/easy-redirect.svg" alt="easy-redirect" /></a><br/>
-      <a href="https://github.com/NHTanvir/easy-redirect/stargazers"><img src="https://img.shields.io/github/stars/NHTanvir/easy-redirect?style=for-the-badge&logo=github&label=Stars&color=7C3AED" alt="easy-redirect stars" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/NHTanvir/mcp-security-scan"><img width="100%" src="https://raw.githubusercontent.com/NHTanvir/nhtanvir/master/assets/cards/mcp-security-scan.svg" alt="mcp-security-scan" /></a><br/>
-      <a href="https://github.com/NHTanvir/mcp-security-scan/stargazers"><img src="https://img.shields.io/github/stars/NHTanvir/mcp-security-scan?style=for-the-badge&logo=github&label=Stars&color=7C3AED" alt="mcp-security-scan stars" /></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/NHTanvir/agent-ci-regression"><img width="100%" src="https://raw.githubusercontent.com/NHTanvir/nhtanvir/master/assets/cards/agent-ci-regression.svg" alt="agent-ci-regression" /></a><br/>
-      <a href="https://github.com/NHTanvir/agent-ci-regression/stargazers"><img src="https://img.shields.io/github/stars/NHTanvir/agent-ci-regression?style=for-the-badge&logo=github&label=Stars&color=7C3AED" alt="agent-ci-regression stars" /></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/NHTanvir/wp-pond"><img width="49%" src="https://raw.githubusercontent.com/NHTanvir/nhtanvir/master/assets/cards/wp-pond.svg?v=2" alt="wp-pond" /></a>
+  <a href="https://github.com/NHTanvir/awesome-ai-dev-tools"><img width="49%" src="https://raw.githubusercontent.com/NHTanvir/nhtanvir/master/assets/cards/awesome-ai-dev-tools.svg?v=2" alt="awesome-ai-dev-tools" /></a>
+  <a href="https://github.com/NHTanvir/lancer"><img width="49%" src="https://raw.githubusercontent.com/NHTanvir/nhtanvir/master/assets/cards/lancer.svg?v=2" alt="lancer" /></a>
+  <a href="https://github.com/NHTanvir/easy-redirect"><img width="49%" src="https://raw.githubusercontent.com/NHTanvir/nhtanvir/master/assets/cards/easy-redirect.svg?v=2" alt="easy-redirect" /></a>
+  <a href="https://github.com/NHTanvir/mcp-security-scan"><img width="49%" src="https://raw.githubusercontent.com/NHTanvir/nhtanvir/master/assets/cards/mcp-security-scan.svg?v=2" alt="mcp-security-scan" /></a>
+  <a href="https://github.com/NHTanvir/agent-ci-regression"><img width="49%" src="https://raw.githubusercontent.com/NHTanvir/nhtanvir/master/assets/cards/agent-ci-regression.svg?v=2" alt="agent-ci-regression" /></a>
+</p>
 
 <p align="center"><i>If something here is useful to you, a ⭐ on the repo really helps — thank you!</i></p>
 
