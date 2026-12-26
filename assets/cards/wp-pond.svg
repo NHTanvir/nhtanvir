@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="155" viewBox="0 0 420 155" role="img" aria-label="wp-pond" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+<rect width="420" height="155" rx="8" fill="#0D1117"/>
+<rect width="5" height="155" rx="2.5" fill="#7C3AED"/>
+<text x="25" y="38" fill="#A78BFA" font-size="18" font-weight="600">wp-pond</text>
+<text x="25" y="68" fill="#c9d1d9" font-size="13">Free, open-source LocalWP alternative for local</text><text x="25" y="88" fill="#c9d1d9" font-size="13">WordPress development without Docker. A desktop app for</text><text x="25" y="108" fill="#c9d1d9" font-size="13">Linux and Windows (beta): per-site PHP 5.2–8.x…</text>
+<circle cx="31" cy="134" r="6" fill="#dea584"/><text x="44" y="138.5" fill="#8b949e" font-size="12">Rust</text>
+</svg>
